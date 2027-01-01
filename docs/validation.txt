@@ -1,0 +1,35 @@
+python tests/run_all.py
+2027-01-01, Windows 11, Python 3.10.11, Warp 1.19.0, NumPy 2.2.6, SciPy 1.15.3, NVIDIA GeForce RTX 5090 (driver 610.88)
+
+ # | result | seconds | measured / reference
+ 1 | PASS   |    0.07 | shear 3.7769e-08, stretch 2.6577e-06
+ 2 | PASS   |    0.00 | 90 deg 5.4219e-06
+ 3 | PASS   |    0.01 | 11999.692 / 12000.0 Pa, nu 0.490025
+ 4 | PASS   |    0.46 | 5.014741 / 5.01675 Hz
+ 5 | PASS   |    0.90 | 0.261199 -> 0.295158 -> 0.306836 / 0.32000 mm, 4.114%
+ 6 | PASS   |    0.15 | 0.04699659 / 0.04696655 zeta
+ 7 | PASS   |    0.53 | dt 238.095 us, momentum 0.00002%, energy 0.80705%, dt 19.984 us, momentum 0.00009%, energy 0.07375%
+ 8 | PASS   |   11.69 | 0.541826 -> 0.469174 -> 0.451171 -> 0.445668 / 0.421108 N, error % 28.6668 -> 11.4141 -> 7.13897 -> 5.83212
+                     plate 2 mm, actual mm 1.85954 -> 1.90966 -> 1.93959 -> 1.94711, depth mm 0.140462 -> 0.090342 -> 0.0604093 -> 0.0528879, height-based error % 43.5172 -> 19.413 -> 12.1831 -> 10.1732
+ 9 | PASS   |    0.74 | dV -0.4982%, min J 0.903978, nan False, depth 0.2051 mm, dt 37.879 us
+10 | PASS   |    0.01 | biaxial 1.19209e-07, prestress 4.76837e-07
+11 | PASS   |    0.02 | J -0.500000 -> 1.000000, nan False
+12 | INFO   |    0.32 | 29791 cells, 11532 triangles, dt 71.2251 us x 234, speed x 3.53344 -> 3.64573 -> 3.54093, best 3.6457, median 3.5409
+13 | PASS   |    0.02 | warped patch 9.53283e-07
+14 | PASS   |    0.75 | E 500 Pa, p 1981.97/1976.82 Pa, dV -1.3534%/-1.3179%, J 0.98324, 146.20 us
+                      E 1000 Pa, p 1981.98/1976.83 Pa, dV -1.3531%/-1.3179%, J 0.98332, 141.24 us
+                      E 2000 Pa, p 1981.98/1976.85 Pa, dV -1.3527%/-1.3179%, J 0.98343, 132.28 us
+15 | PASS   |    2.44 | KE 8.835e-09 -> 1.103e-08, J 0.67697, 13.103 us
+16 | PASS   |    0.41 | T 63.3519/63.1579 N/m, p 0.78751/0.78947 kPa, gap 0.4803 mm, 119.904 us
+17 | PASS   |    0.10 | force, displacement, velocity 1.20223e-07 -> 7.56133e-07 -> 1.09091e-06
+18 | PASS   |    0.08 | pull 9.08375/9.08375 mN, off 4.37322e-07, compressed 0, returned 0.000%, 980.39 us
+19 | PASS   |    2.32 | cloth rests 2.17 mm above the mound (set 2.20), lowest 14.2 mm above the base, 0.1 mm/s
+20 | PASS   |    0.11 | taut fibres (e 0.89), largest / first kinetic energy 0.718759 -> 0.0872066, fibre energy against force 0.000132
+21 | PASS   |    0.13 | dt 877.19 -> 124.38 us, force beyond lock 1.000000 of the formula, min J 0.8683, nan False
+22 | PASS   |    0.73 | anchors 3.98295 -> 4.0022 -> 4.00047 mm (to 4), home 0.0000, restored 4.0000; pins, floor 6 -> -3.99041 -> 6 -> -4 -> 6 -> -4 -> 6 -> -4 mm (to 6, -4)
+                     cloth restored to 0, broken cloth reported True, mass added at a coarse step 634%
+23 | PASS   |    0.81 | box sent to -50.0 mm, held by the cloth at -1.58075 -> -1.58077 -> -1.58077 mm, gap 0.8 -> 0.8 -> 0.8 mm (0.8 set)
+                     cloth / box mass 0.423864 -> 3.98458 -> 18, late speed 0.000158104 -> 0.000157297 -> 0.0004828 mm/s
+24 | PASS   |    0.30 | friction error 1.46e-05, gravity after a stop 1, settles True, band lifted to 50.00 mm (50), cloth turned to -50.0001 -> 1.4328e-07 -> 3.19625e-07 mm (-50, 0, 0), wrong input refused True
+ + | PASS   |    0.55 | fiber, anchors, settle, graph, restore, drive, self contact, slip 0.045533 mm
+total 23.65 s, failed []

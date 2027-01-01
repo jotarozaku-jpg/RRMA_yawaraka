@@ -1,0 +1,18 @@
+# 参考文献 ／ References ／ 参考文献
+
+プログラムは一から書いたもので、下の資料のコードは写していません。ただし、使っている式・手順・試験の理論値は、これらの資料に基づいています。背景を知るための資料も含みます。<br>
+The program was written from scratch and does not copy code from these sources. The formulas, methods and theoretical test values it uses are, however, based on them. Some entries are background reading.<br>
+程序是从零编写的，没有照搬以下资料的代码。不过，所用的公式、方法和测试的理论值都以这些资料为依据。其中也包括一些背景资料。
+
+| 資料 ／ Work ／ 资料 | 関わる所 ／ Topic ／ 相关内容 |
+|---|---|
+| Miller, K., Joldes, G., Lance, D., Wittek, A. (2007). Total Lagrangian explicit dynamics finite element algorithm for computing soft tissue deformation. *Communications in Numerical Methods in Engineering* 23(2), 121–134. [doi:10.1002/cnm.887](https://doi.org/10.1002/cnm.887) | 元の形を基準に、細かい刻みで進める方法 ／ Explicit stepping from the original shape ／ 以原始形状为基准的显式推进 |
+| Smith, B., de Goes, F., Kim, T. (2018). Stable Neo-Hookean Flesh Simulation. *ACM Transactions on Graphics* 37(2), 1–15. [doi:10.1145/3180491](https://doi.org/10.1145/3180491) | つぶれても壊れにくい材料の式。中身のエネルギーはこの形に基づいています。対数の項は使っていません ／ Materials that survive collapse; the energy of the inside is based on this form, without its logarithmic term ／ 被压塌也不易出错的材料公式。内部的能量以这种形式为基础，但没有使用其中的对数项 |
+| Macklin, M., Müller, M. (2021). A Constraint-based Formulation of Stable Neo-Hookean Materials. *Motion, Interaction and Games*. [doi:10.1145/3487983.3488289](https://doi.org/10.1145/3487983.3488289) | 同じ種類の材料の、別の解き方 ／ Another way to solve similar materials ／ 同类材料的另一种解法 |
+| Nagtegaal, J. C., Parks, D. M., Rice, J. R. (1974). On numerically accurate finite element solutions in the fully plastic range. *Computer Methods in Applied Mechanics and Engineering* 4(2), 153–177. [doi:10.1016/0045-7825(74)90032-2](https://doi.org/10.1016/0045-7825(74)90032-2) | 体積を保つと不自然に硬くなる問題 ／ Artificial stiffness when volume is preserved ／ 保持体积时的体积锁定（虚假变硬）问题 |
+| Simo, J. C., Taylor, R. L., Pister, K. S. (1985). Variational and projection methods for the volume constraint in finite deformation elasto-plasticity. *Computer Methods in Applied Mechanics and Engineering* 51(1–3), 177–208. [doi:10.1016/0045-7825(85)90033-7](https://doi.org/10.1016/0045-7825(85)90033-7) | 大きな変形での体積の扱い ／ Volume constraints at large deformation ／ 大变形下的体积约束 |
+| Gibson, S. F. F. (1998). Constrained elastic surface nets: Generating smooth surfaces from binary segmented data. *MICCAI '98*, Lecture Notes in Computer Science 1496, 888–898. [doi:10.1007/BFb0056277](https://doi.org/10.1007/BFb0056277) | 見本の形の、なめらかな面の作り方 ／ Smooth surfaces for the demo shapes ／ 示例形状的平滑表面 |
+| Johnson, K. L. (1985). *Contact Mechanics*. Cambridge University Press. [doi:10.1017/CBO9781139171731](https://doi.org/10.1017/CBO9781139171731) | 球を押す試験の理論値（ヘルツ接触） ／ Theory for the sphere test (Hertz contact) ／ 压球测试的理论值（赫兹接触） |
+| Samani, A., Zubovits, J., Plewes, D. (2007). Elastic moduli of normal and pathological human breast tissues: an inversion-technique-based investigation of 169 samples. *Physics in Medicine and Biology* 52(6), 1565–1576. [doi:10.1088/0031-9155/52/6/002](https://doi.org/10.1088/0031-9155/52/6/002) | 人体のやわらかい組織の硬さを測った研究 ／ Measured stiffness of human soft tissue ／ 人体软组织弹性模量的实测研究 |
+| Quilez, I. Distance functions; Smooth minimum; Ellipsoid SDF. [distfunctions](https://iquilezles.org/articles/distfunctions/), [smin](https://iquilezles.org/articles/smin/), [ellipsoids](https://iquilezles.org/articles/ellipsoids/) | 箱・カプセル・楕円体の距離の式と、形をなめらかにつなぐ式 ／ Distance formulas for boxes, capsules and ellipsoids, and smooth blending of shapes ／ 盒、胶囊、椭球的距离公式，以及形状的平滑融合 |
+| NVIDIA Warp. [github.com/NVIDIA/warp](https://github.com/NVIDIA/warp) | GPU で動かす土台 ／ GPU framework ／ GPU 计算框架 |

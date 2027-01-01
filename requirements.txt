@@ -1,0 +1,4 @@
+warp-lang>=1.19,<2
+numpy
+scipy
+pillow  # only for the pictures in examples/
